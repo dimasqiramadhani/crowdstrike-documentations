@@ -129,13 +129,13 @@ git lfs install
 With Git LFS installed, a normal clone will automatically download the PDFs:
 
 ```bash
-git clone [https://github.com/dimasqiramadhani/crowdstrike-documentations.git](https://github.com/dimasqiramadhani/crowdstrike-documentations.git)
+git clone https://github.com/dimasqiramadhani/crowdstrike-documentations.git
 ```
 
 Because the total archive size is ~375 MiB, use a shallow clone if you only need the latest copy without full Git history:
 
 ```bash
-git clone --depth 1 [https://github.com/dimasqiramadhani/crowdstrike-documentations.git](https://github.com/dimasqiramadhani/crowdstrike-documentations.git)
+git clone --depth 1 https://github.com/dimasqiramadhani/crowdstrike-documentations.git
 ```
 
 ### 3. Pull LFS Files Manually (If Needed)
@@ -149,7 +149,7 @@ git lfs pull
 To skip downloading all LFS objects during clone and pull only specific files later:
 
 ```bash
-GIT_LFS_SKIP_SMUDGE=1 git clone [https://github.com/dimasqiramadhani/crowdstrike-documentations.git](https://github.com/dimasqiramadhani/crowdstrike-documentations.git)
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/dimasqiramadhani/crowdstrike-documentations.git
 cd crowdstrike-documentations
 git lfs pull --include="Next-Gen SIEM.pdf"
 ```
